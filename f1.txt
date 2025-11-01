@@ -1,3 +1,23 @@
 hello this is from
 the f1.txt
-it is just a sample for the project 
+it is just a sample for the project
+
+1.git config
+2.git init
+3.git status
+4.git add <filename>
+5.git add
+6.git restore
+7.git commit -m "message"
+8.git push
+9.git clone
+10.git pull
+11.git fetch
+12.git merge <branch-name>
+13.git rebase <brance name>
+14.git rm
+15.git log
+16.git branckh
+17.git checkout <branch switch out>
+18.git stash
+19.git stash apply
